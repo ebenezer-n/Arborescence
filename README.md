@@ -1,4 +1,4 @@
-# 🌳 arborescence
+# 🌳 Arborescence
 
 > **RESET_01 – J4.B** · Projet de synthèse : reconstruction d'arborescence
 > Thème : récursivité, fichiers texte
