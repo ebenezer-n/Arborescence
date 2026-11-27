@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1795449495 source:c:\users\hp\documents\projetsc\j4_arborescence\arborescence\arborescence\afficher_arbre.c
+	"arborescence.h"
+	<stdio.h>
+
+1795448684 c:\users\hp\documents\projetsc\j4_arborescence\arborescence\arborescence\arborescence.h
+
+1795449408 source:c:\users\hp\documents\projetsc\j4_arborescence\arborescence\arborescence\compter_fichiers.c
+	"arborescence.h"
+
+1795449508 source:c:\users\hp\documents\projetsc\j4_arborescence\arborescence\arborescence\liberer_arbre.c
+	"arborescence.h"
+	<stdlib.h>
+
+1795603794 source:c:\users\hp\documents\projetsc\j4_arborescence\arborescence\arborescence\main.c
+	"arborescence.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1795452838 source:c:\users\hp\documents\projetsc\j4_arborescence\arborescence\arborescence\parser_arborescence.c
+	"arborescence.h"
+	<stdio.h>
+	<stdlib.h>
+
+1795449426 source:c:\users\hp\documents\projetsc\j4_arborescence\arborescence\arborescence\profondeur_max.c
+	"arborescence.h"
+
+1795449462 source:c:\users\hp\documents\projetsc\j4_arborescence\arborescence\arborescence\taille_totale.c
+	"arborescence.h"
+

@@ -1,0 +1,7 @@
+projet/
+  src/
+    main.c (120)
+    utils.c (85)
+  docs/
+    readme.txt (10)
+  build.log (5)
