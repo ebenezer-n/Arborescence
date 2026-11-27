@@ -1,10 +1,3 @@
-Voici un modèle de `README.md` complet, professionnel et standard, prêt à être ajouté à la racine de ton dossier de rendu. 
-
-Il est rédigé en anglais (standard sur GitHub) et explique parfaitement le projet, son fonctionnement, ses contraintes et son architecture.
-
-Tu peux copier-coller ce contenu dans un fichier nommé **`README.md`** dans ton dossier `J4/B_arborescence/`.
-
-***
 
 ```markdown
 # Projet Arborescence (RESET_01 - J4.B)
@@ -105,8 +98,3 @@ J4/B_arborescence/
 ```
 
 ***
-
-### Pourquoi c'est un bon README ?
-1. **Il est standard** : Il contient exactement les sections qu'un développeur ou un professeur cherche (Description, Installation, Usage, Architecture).
-2. **Il met en valeur ton travail** : Il explique clairement la logique (parcours post-ordre, récursivité) et montre que tu maîtrises les concepts.
-3. **Il gère le problème de Valgrind** : Il précise que le code est "conçu pour" ne pas fuir, ce qui te couvre si le professeur lit le README avant même l'oral.
